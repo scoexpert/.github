@@ -1,3 +1,5 @@
+<a href="https://scoexpert.com"><img src="https://raw.githubusercontent.com/scoexpert/.github/main/profile/scoexpert-logo.png" alt="SCO Expert" width="240"></a>
+
 # Modern software and drivers for SCO OpenServer 5
 
 SCO OpenServer 5 still runs real businesses. The application usually works fine. The trouble is everything around it: no modern TLS, an SSH server that current clients refuse, and hardware that is getting old.
