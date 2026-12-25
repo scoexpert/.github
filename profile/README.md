@@ -11,7 +11,7 @@ We build the missing pieces and publish them here, free for anyone to use.
 | If you want to | Use |
 | --- | --- |
 | Run OpenServer as a virtual machine | [VirtIO disk and network drivers](https://github.com/scoexpert/sco-openserver-proxmox) for Proxmox and KVM |
-| Put modern tools on an existing system | On 5.0.7, [entropyd](https://github.com/scoexpert/entropyd-for-SCO-OpenServer-5) first, then [curl](https://github.com/scoexpert/curl-for-SCO-OpenServer-5) and [GNU tar](https://github.com/scoexpert/Tar-1.34-for-SCO-OpenServer-5). On 5.0.5 and 5.0.6, start with curl. The rest can then be downloaded directly |
+| Put modern tools on an existing system | On 5.0.7, [entropyd](https://github.com/scoexpert/entropyd-for-SCO-OpenServer-5) first, then [curl](https://github.com/scoexpert/curl-for-SCO-OpenServer-5) and [GNU tar](https://github.com/scoexpert/Tar-1.34-for-SCO-OpenServer-5). On 5.0.6, start with curl. On 5.0.5, follow [the 5.0.5 guide](https://scoexpert.com/guides/openssh-sco-openserver-5-0-5/). The rest can then be downloaded directly |
 | Log in from a current computer | [OpenSSH](https://github.com/scoexpert/OpenSSH-10.5p1-for-SCO-OpenServer-5) |
 | Back up to Linux or a NAS | [rsync](https://github.com/scoexpert/rsync-3.5.2-for-SCO-OpenServer-5) |
 | Send email through a modern mail service | [msmtp](https://github.com/scoexpert/msmtp-1.8.34-for-SCO-OpenServer-5) |
